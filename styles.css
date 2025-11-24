@@ -1,0 +1,91 @@
+/* Default visibility */
+.desktop-nav-container {
+  display: block;
+}
+.mobile-nav-container {
+  display: none;
+}
+
+/* Centered container */
+#carousel-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 200px;
+}
+/* Define the size of the carousel */
+#carouselExample {
+  width: 75vw;
+  height: 50vh;
+}
+
+/* Make sure carousel img is same dimensions with his container */
+.carousel-item img {
+  width: 75vh;
+  height: 50vh;
+  object-fit: cover;
+}
+
+/* Wrapper for the carousel description */
+.carousel-description-container {
+  width: 100%;
+}
+.carousel-description-container p {
+  padding: 10px 50px 0px 50px;
+  text-align: center;
+  font-weight: bold;
+}
+#products-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.card img{
+  height: 360px;
+}
+footer {
+  height: 30vh;
+  padding: 40px 10px;
+  text-align: center;
+}
+#Social-media-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+
+}
+.SVG{
+width: 30px;
+height: 30px;
+
+}
+
+
+/* ------------------------------------------------------------------------------------------ */
+/* ------------------------------------------------------------------------------------------ */
+/* ------------------------------------------------------------------------------------------ */
+
+@media (max-width: 768px) {
+  .mobile-nav-container {
+    display: block;
+  }
+  .desktop-nav-container {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  #products-list {
+    width: 60%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+  }
+  .card {
+    width: 500px !important;
+  }
+}

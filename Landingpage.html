@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rabbit selling</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <!-- mobile nav -->
+      <nav class="mobile-nav-container navbar navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">CuteRabits</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasDarkNavbar"
+            aria-controls="offcanvasDarkNavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="offcanvas offcanvas-end text-bg-dark"
+            tabindex="-1"
+            id="offcanvasDarkNavbar"
+            aria-labelledby="offcanvasDarkNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">
+                CuteRabits
+              </h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Rabbits</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Help
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="#">Feedback</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Terms of use</a>
+                    </li>
+                    <li>
+                      <hr class="dropdown-divider" />
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">Contact us</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+              <form class="d-flex mt-3" role="search">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                />
+                <button class="btn btn-success" type="submit">Search</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- Desktop nav -->
+      <nav
+        class="desktop-nav-container navbar navbar-expand-lg bg-body-tertiary"
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">CuteRabits</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Rabbits</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Help
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Feedback</a></li>
+                  <li><a class="dropdown-item" href="#">Terms of use</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Contact us</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Caroussel -->
+    <main>
+      <section id="carousel-container">
+        <div class="carousel-description-container">
+          <p>Rabbit shop listings</p>
+        </div>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="https://www.fdc03.chasseauvergnerhonealpes.com/wp-content/uploads/sites/8/2018/07/lapin-de-garenne-1200x675.jpg"
+                class="d-block w-100"
+                alt="not found"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8CXNNqmeq-kOJaEC3qOuRrF_BimDd8AKrpw&s"
+                class="d-block w-100"
+                alt="not found"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://lemagdesanimaux.ouest-france.fr/images/dossiers/2022-09/lapin-erreur-061313.jpg"
+                class="d-block w-100"
+                alt="not found"
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      <section id="products-list">
+        <div class="card" style="width: 18rem">
+          <img
+            src="https://www.first-nature.com/mammals/images/oryctolagus-coniculus1.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Oryctolagus</h5>
+            <p class="card-text">
+              (European Rabbit): The main species is the European rabbit
+              (Oryctolagus cuniculus).
+            </p>
+            <a href="#" class="btn btn-primary">Buy now!</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            src="https://i.pinimg.com/564x/63/12/72/6312729f0a720be4d57f9c604dfc2fb0.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Pentalagus</h5>
+            <p class="card-text">
+              (Amami Rabbit): Also known as the Ryūkyū rabbit (Pentalagus furnessi). 
+            </p>
+            <a href="#" class="btn btn-primary">Buy now!</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Pygmy_Rabbit_%28Sylvilagus_idahoensis%29_on_Seedskadee_NWR_01_%2813676995745%29.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Brachylagus</h5>
+            <p class="card-text">
+              (Pygmy Rabbit): A small species found in North America. 
+            </p>
+            <a href="#" class="btn btn-primary">Buy now!</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW8zJTNFm-MmzMEkgFh-yngSD3D_7GLSeMLw&s"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Bunolagus</h5>
+            <p class="card-text">
+              (Riverine Rabbit): A species found in parts of Africa and Asia. 
+            </p>
+            <a href="#" class="btn btn-primary">Buy now!</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <hr />
+      <div class="footer-container">
+        <p>&copy; 2025 Rabbit Selling Company. All rights reserved.</p>
+        <div id="Social-media-icons">
+          <a href="https://www.facebook.com/">
+            <img class="SVG" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png" alt="na">
+          </a>
+          <a href="https://www.instagram.com/">
+            <img class="SVG" src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="na">
+          </a>
+          <a href="https://www.youtube.com/">
+            <img class="SVG" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1280px-YouTube_full-color_icon_%282017%29.svg.png" alt="na">
+          </a>
+        </div>
+          
+        
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
